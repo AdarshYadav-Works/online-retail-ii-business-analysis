@@ -215,6 +215,25 @@ Dataset License: Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 The original dataset has been cleaned, transformed and analysed for educational and portfolio purposes.
 
+---
+
+## Project Documentation
+
+| Resource | Description | Access |
+|---|---|---|
+| Professional Project Report | Executive summary, methodology, findings and business recommendations | [View PDF](Documentation/Retail_Analysis_Project_Report_Final.pdf) |
+| Editable Project Report | Complete project documentation in Word format | [Download DOCX](Documentation/Retail_Analysis_Project_Report_Final.docx) |
+| Technical Learning Guide | Power Query, Power Pivot, DAX, dashboard development and validation | [Download Guide](Documentation/Retail_Analysis_Technical_Learning_Guide_Final.docx) |
+| Dataset Documentation | Official source, data dictionary, licensing and refresh instructions | [View Dataset Details](Dataset/Dataset_Source.md) |
+
+## Interactive Workbook Availability
+
+The interactive Excel workbook is available upon request for
+portfolio evaluation and technical demonstration.
+
+The workbook is retained privately to protect residual local
+system metadata while preserving its embedded Power Pivot
+Data Model and interactive functionality.
 ## Author
 
 **Adarsh Yadav**
